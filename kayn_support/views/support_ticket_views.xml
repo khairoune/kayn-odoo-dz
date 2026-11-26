@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_kayn_support_ticket_list" model="ir.ui.view">
+        <field name="name">kayn.support.ticket.list</field>
+        <field name="model">kayn.support.ticket</field>
+        <field name="arch" type="xml">
+            <list string="Signalements" decoration-muted="state == 'done'" decoration-danger="severity == 'blocking' and state != 'done'">
+                <field name="name"/>
+                <field name="create_date" string="Date" optional="show"/>
+                <field name="user_id" optional="show"/>
+                <field name="category" optional="show"/>
+                <field name="severity" optional="show"/>
+                <field name="module_id" optional="show"/>
+                <field name="description" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'" decoration-info="state == 'sent'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_kayn_support_ticket_search" model="ir.ui.view">
+        <field name="name">kayn.support.ticket.search</field>
+        <field name="model">kayn.support.ticket</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="description"/>
+                <field name="error_text"/>
+                <field name="user_id"/>
+                <field name="module_id"/>
+                <filter name="open" string="Non résolus" domain="[('state', '!=', 'done')]"/>
+                <filter name="blocking" string="Bloquants" domain="[('severity', '=', 'blocking')]"/>
+                <filter name="mine" string="Mes signalements" domain="[('user_id', '=', uid)]"/>
+                <separator/>
+                <filter name="g_state" string="État" context="{'group_by': 'state'}"/>
+                <filter name="g_module" string="Module" context="{'group_by': 'module_id'}"/>
+                <filter name="g_category" string="Type" context="{'group_by': 'category'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_kayn_support_ticket_form" model="ir.ui.view">
+        <field name="name">kayn.support.ticket.form</field>
+        <field name="model">kayn.support.ticket</field>
+        <field name="arch" type="xml">
+            <form string="Signalement">
+                <header>
+                    <button name="action_download_report" type="object" string="Télécharger le rapport (à envoyer à KAYN)"
+                            class="btn-primary" invisible="not id"/>
+                    <button name="action_refresh_server_log" type="object" string="Actualiser les erreurs serveur"
+                            invisible="not id or state == 'done'"/>
+                    <button name="action_done" type="object" string="Marquer résolu"
+                            invisible="not id or state == 'done'" groups="base.group_system"/>
+                    <button name="action_reopen" type="object" string="Rouvrir" invisible="state != 'done'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-info" role="status" invisible="id">
+                        Décrivez le problème puis cliquez sur <b>Enregistrer</b> : les informations techniques sont
+                        ajoutées automatiquement. Cliquez ensuite sur <b>Télécharger le rapport</b> et envoyez le
+                        fichier à KAYN Services (WhatsApp ou e-mail).
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="category"/>
+                            <field name="severity"/>
+                            <field name="module_id" options="{'no_create': True, 'no_open': True}"/>
+                        </group>
+                        <group>
+                            <field name="user_id" options="{'no_open': True}"/>
+                            <field name="create_date" string="Date" invisible="not id"/>
+                            <field name="url" widget="url"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="description" placeholder="Ex. : en cliquant sur « Générer » dans Paie du mois, un message « Oups » s'affiche."/>
+                        <field name="steps" placeholder="1. Paie DZ → Paie du mois&#10;2. Nouveau&#10;3. Générer les bulletins"/>
+                        <field name="expected" placeholder="Ex. : les bulletins des 4 employés sont créés."/>
+                        <field name="attachment_ids" widget="many2many_binary" string="Captures d'écran"/>
+                        <field name="resolution" invisible="state != 'done'" readonly="1" groups="!base.group_system"/>
+                    </group>
+                    <notebook>
+                        <page string="Détail technique" name="tech">
+                            <group>
+                                <field name="error_text" placeholder="Rempli automatiquement depuis la fenêtre d'erreur (bouton « Signaler à KAYN »)."/>
+                                <field name="tech_info" invisible="not id"/>
+                                <field name="server_log" invisible="not id"/>
+                            </group>
+                        </page>
+                        <page string="Solution" name="resolution" groups="base.group_system">
+                            <field name="resolution" placeholder="Cause et correction apportée (version du module)."/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_kayn_support_ticket" model="ir.actions.act_window">
+        <field name="name">Signalements</field>
+        <field name="res_model">kayn.support.ticket</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Aucun problème signalé</p>
+            <p>Un souci ? Cliquez sur « Nouveau », décrivez-le et envoyez le rapport à KAYN Services.</p>
+        </field>
+    </record>
+
+    <record id="action_kayn_support_ticket_new" model="ir.actions.act_window">
+        <field name="name">Signaler un problème</field>
+        <field name="res_model">kayn.support.ticket</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <menuitem id="menu_kayn_support_root" name="Support KAYN" sequence="900"
+              web_icon="kayn_support,static/description/icon.png" groups="base.group_user">
+        <menuitem id="menu_kayn_support_new" name="Signaler un problème" action="action_kayn_support_ticket_new" sequence="10"/>
+        <menuitem id="menu_kayn_support_tickets" name="Signalements" action="action_kayn_support_ticket" sequence="20"/>
+    </menuitem>
+</odoo>

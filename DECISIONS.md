@@ -20,3 +20,13 @@
   client** (révocable individuellement) ; le compte GitHub d'Amine n'est jamais connecté chez un client.
 - Installation chez Amine : Git for Windows installé (2.56.1) ; mise à jour = `git pull` + `docker compose restart`
   + « Mettre à niveau » dans Odoo.
+
+## 2026-11-26 (Support KAYN)
+- Module gratuit **`kayn_support`** pour signaler un bug avec un rapport technique complet (.zip) envoyé à KAYN :
+  plus de captures floues ni d'erreurs recopiées à la main.
+- Installé automatiquement chez tous les clients : `kayn_dz_base` en dépend.
+- Erreurs serveur stockées en base via l'option standard Odoo `log_db = %d` (pas de code maison de journalisation),
+  conservées 30 jours.
+- Le rapport n'est **pas** envoyé automatiquement sur Internet : l'utilisateur télécharge le .zip et l'envoie
+  (confidentialité des données du client, pas de dépendance réseau).
+- Mots de passe, jetons et clés masqués dans le rapport.

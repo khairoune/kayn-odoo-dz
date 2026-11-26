@@ -1,6 +1,6 @@
 {
     'name': 'KAYN DZ Base - Algérie',
-    'version': '20.0.1.0.0',
+    'version': '20.0.1.1.0',
     'summary': "Wilayas (69), NIF, NIS, RC, Article d'imposition, NIN et forme juridique pour l'Algérie",
     'description': """
 KAYN DZ Base
@@ -17,7 +17,7 @@ Données de base algériennes pour Odoo 20 (Community et Enterprise) :
     'website': 'https://kaynservice.com',
     'category': 'Localization',
     'countries': ['dz'],
-    'depends': ['base'],
+    'depends': ['base', 'kayn_support'],
     'data': [
         'data/res_country_data.xml',
         'data/res.country.state.csv',
