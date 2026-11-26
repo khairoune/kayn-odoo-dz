@@ -1,0 +1,86 @@
+<section class="container" style="max-width:960px;margin:auto;font-family:Arial,Helvetica,sans-serif;color:#1f2937;">
+
+  <!-- Hero -->
+  <div style="text-align:center;padding:40px 20px;background:linear-gradient(135deg,#1e3f7a 0%,#2f5fb3 100%);border-radius:12px;color:#ffffff;">
+    <h1 style="font-size:34px;margin:0 0 10px 0;color:#ffffff;">KAYN Support – One-click Bug Report</h1>
+    <p style="font-size:18px;margin:0;color:#e3ebf8;">
+      Stop sending blurry screenshots. Send your integrator a complete technical report in one click.
+    </p>
+    <p style="margin-top:18px;">
+      <span style="display:inline-block;background:#ffffff;color:#1e3f7a;padding:6px 14px;border-radius:20px;font-weight:bold;margin:3px;">Odoo 20 Community</span>
+      <span style="display:inline-block;background:#ffffff;color:#1e3f7a;padding:6px 14px;border-radius:20px;font-weight:bold;margin:3px;">Odoo 20 Enterprise</span>
+      <span style="display:inline-block;background:#ffd140;color:#1e3f7a;padding:6px 14px;border-radius:20px;font-weight:bold;margin:3px;">Free – LGPL-3</span>
+    </p>
+  </div>
+
+  <!-- Problem -->
+  <div style="padding:30px 10px 10px 10px;">
+    <h2 style="color:#1e3f7a;border-bottom:3px solid #1e3f7a;padding-bottom:6px;">The problem</h2>
+    <p style="font-size:16px;line-height:1.6;">
+      When something goes wrong, users copy error messages by hand, send phone photos of the screen,
+      and forget which Odoo version or modules they use. Support loses hours just understanding the issue.
+      <b>KAYN Support</b> collects everything automatically and packs it into a single file.
+    </p>
+  </div>
+
+  <!-- Features -->
+  <div style="padding:10px;">
+    <h2 style="color:#1e3f7a;border-bottom:3px solid #1e3f7a;padding-bottom:6px;">Key features</h2>
+    <table style="width:100%;border-collapse:separate;border-spacing:12px;">
+      <tr>
+        <td style="width:50%;vertical-align:top;background:#f1f5fc;border-left:5px solid #1e3f7a;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#1e3f7a;">"Report" button in the error dialog</h3>
+          <p style="margin:0;line-height:1.5;">A new button in Odoo's standard error window opens a report
+          with the error already filled in. No copy-paste needed.</p>
+        </td>
+        <td style="width:50%;vertical-align:top;background:#f1f5fc;border-left:5px solid #1e3f7a;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#1e3f7a;">Structured reports</h3>
+          <p style="margin:0;line-height:1.5;">Type, severity and module are chosen from closed lists;
+          users add a description, steps to reproduce and screenshots.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align:top;background:#f1f5fc;border-left:5px solid #1e3f7a;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#1e3f7a;">Automatic technical context</h3>
+          <p style="margin:0;line-height:1.5;">Odoo version, installed modules, company, language, browser,
+          user groups and the latest server errors (when <code>log_db</code> is enabled) are added for you.</p>
+        </td>
+        <td style="vertical-align:top;background:#f1f5fc;border-left:5px solid #1e3f7a;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#1e3f7a;">Downloadable .zip report</h3>
+          <p style="margin:0;line-height:1.5;">One click creates a .zip (text report + screenshots) ready to send
+          by e-mail or messaging to your integrator.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align:top;background:#f1f5fc;border-left:5px solid #1e3f7a;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#1e3f7a;">Privacy first</h3>
+          <p style="margin:0;line-height:1.5;">Nothing is sent over the Internet automatically: the user decides
+          what to share. Passwords, tokens and keys found in errors are masked.</p>
+        </td>
+        <td style="vertical-align:top;background:#f1f5fc;border-left:5px solid #1e3f7a;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#1e3f7a;">Right access for each user</h3>
+          <p style="margin:0;line-height:1.5;">Users see only their own reports. Administrators see all reports
+          and mark them as resolved. Server error logs are purged after 30 days.</p>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Install -->
+  <div style="padding:10px;">
+    <h2 style="color:#1e3f7a;border-bottom:3px solid #1e3f7a;padding-bottom:6px;">Installation</h2>
+    <ol style="font-size:16px;line-height:1.8;">
+      <li>Copy <code>kayn_support</code> into your addons folder and restart Odoo.</li>
+      <li>Developer mode → <b>Apps → Update Apps List</b> → search <b>KAYN Support</b> → <b>Activate</b>.</li>
+      <li>Optional, to include server errors in reports, add to <code>odoo.conf</code>:<br/>
+        <code>log_db = %d</code> and <code>log_db_level = warning</code></li>
+    </ol>
+  </div>
+
+  <!-- Footer -->
+  <div style="margin:20px 10px 30px 10px;padding:20px;background:#fffbea;border:1px solid #ffd140;border-radius:10px;">
+    <p style="margin:0;line-height:1.6;">Included with all KAYN modules for Algeria (such as <b>KAYN DZ Base</b>).
+    Developed in Oran, Algeria, by KAYN Services.</p>
+  </div>
+
+</section>

@@ -34,3 +34,5 @@
 ## 2026-11-26 (Vitrine Odoo Apps)
 - Page vitrine `kayn_dz_base/static/description/index.html` rédigée **en anglais** (règle Odoo Apps), HTML statique sans JS.
 - Avant publication : icône KAYN (`static/description/icon.png`), captures d'écran, et publier aussi `kayn_support` (dépendance).
+- Icône `kayn_dz_base` : même style que `kayn_support` (carré arrondi 256 px, « DZ » blanc, « KAYN » jaune) en vert Algérie avec trait rouge.
+- Page vitrine `kayn_support` en anglais (bleu KAYN).

@@ -81,10 +81,11 @@ chercher « KAYN » → Activer (nouveau) ou ⋮ → Mettre à niveau (nouvelle 
 
 - 26/11/2026 : V1.0 de `kayn_support` ; `kayn_dz_base` 1.1 (dépend de `kayn_support`) ; 25 tests OK (4 modules) ;
   recette écran en admin, RH et comptable.
+- 26/11/2026 : pages vitrine Odoo Apps (anglais) de `kayn_dz_base` et `kayn_support` ; icône `kayn_dz_base` (verte « DZ KAYN »).
 
 ## Reste à faire
 - Faire confirmer par un comptable les longueurs NIF (15/20), NIS (15), AI (11), NIN (18) et le format RC.
 - Communes (1 541) rattachées aux 69 wilayas : attendre une liste fiable issue du JO n° 25 de 2026.
 - Traduction arabe de l'interface (fichier `i18n/ar.po`).
-- Icône propre KAYN du module.
+- Avant publication Odoo Apps : captures d'écran des 2 modules, compte odoo.com, branche `20.0`.
 - Afficher NIS / RC / AI sur les factures PDF (module Compta DZ).
