@@ -87,5 +87,5 @@ chercher « KAYN » → Activer (nouveau) ou ⋮ → Mettre à niveau (nouvelle 
 - Faire confirmer par un comptable les longueurs NIF (15/20), NIS (15), AI (11), NIN (18) et le format RC.
 - Communes (1 541) rattachées aux 69 wilayas : attendre une liste fiable issue du JO n° 25 de 2026.
 - Traduction arabe de l'interface (fichier `i18n/ar.po`).
-- Avant publication Odoo Apps : captures d'écran des 2 modules, compte odoo.com, branche `20.0`.
+- Avant publication Odoo Apps : captures d'écran des 2 modules (compte odoo.com info@kaynservice.com et branche `20.0` : faits).
 - Afficher NIS / RC / AI sur les factures PDF (module Compta DZ).
