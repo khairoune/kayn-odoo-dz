@@ -9,7 +9,9 @@ Amine n'est pas développeur : Claude écrit, teste et explique ; Amine teste su
 ## Environnement d'Amine
 - Windows 11 en anglais, Docker Desktop + WSL 2.
 - Dossier `C:\odoo-docker` avec `docker-compose.yml` (image `odoo:20` + `postgres:16`), port 8069.
-- Les modules vont dans `C:\odoo-docker\addons` (monté sur `/mnt/extra-addons`).
+- Ce dépôt est cloné dans `C:\odoo-docker\kayn-odoo-dz` et monté directement sur `/mnt/extra-addons`
+  (`./kayn-odoo-dz:/mnt/extra-addons` dans docker-compose.yml). L'ancien dossier `addons` n'est plus utilisé.
+- Git for Windows 2.56.1 installé.
 - Base de test : `kayn_dev` (avec données de démo, devise USD bloquée par la démo).
   Une base `kayn_dz` sans démo, en DZD, est prévue pour les tests réels.
 
@@ -48,9 +50,14 @@ Tester (depuis un clone d'Odoo 20) :
 python3 odoo-bin -d dztest --addons-path=addons,<chemin>/kayn-odoo-dz \
   -i kayn_dz_base --test-tags=/kayn_dz_base --stop-after-init --without-demo=all
 ```
-Installer chez Amine : copier `kayn_dz_base` dans `C:\odoo-docker\addons`,
-`docker compose restart`, mode développeur, Apps → « Mettre à jour la liste des Apps »,
-chercher « KAYN », Activer.
+Mettre à jour chez Amine (PowerShell) :
+```
+cd C:\odoo-docker\kayn-odoo-dz
+git pull
+docker compose restart
+```
+puis Odoo (mode développeur) → Apps → « Mettre à jour la liste des Apps » si nouveau module →
+chercher « KAYN » → Activer (nouveau) ou ⋮ → Mettre à niveau (nouvelle version).
 
 ## État
 - V1.0 de `kayn_dz_base` : terminée, 4 tests OK, installée et vérifiée à l'écran sur Odoo 20 (26/11/2026).
