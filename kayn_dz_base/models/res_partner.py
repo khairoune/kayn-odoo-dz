@@ -41,3 +41,14 @@ class ResPartner(models.Model):
     def check_vat_dz(self, vat):
         """NIF algérien saisi dans le champ « N° TVA » (renommé « NIF » pour l'Algérie)."""
         return check_nif(vat)
+
+    @api.model
+    def _build_vat_error_message(self, country_code, wrong_vat, record_label):
+        if (country_code or '').upper() == 'DZ':
+            return self.env._(
+                "Le NIF [%(nif)s] n'est pas valide (%(record)s).\n"
+                "Format attendu : 15 chiffres (ou 20 pour certaines personnes physiques), "
+                "sans lettres. Exemple : 000131012345678",
+                nif=wrong_vat, record=record_label,
+            )
+        return super()._build_vat_error_message(country_code, wrong_vat, record_label)
