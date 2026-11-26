@@ -34,6 +34,10 @@ Amine n'est pas développeur : Claude écrit, teste et explique ; Amine teste su
   Compta DZ doit **s'appuyer dessus**, pas la refaire.
 
 ## Règles à ne jamais enfreindre
+- **Recette obligatoire avant de dire « c'est prêt »** : base neuve comme chez Amine (Algérie, DZD, sans démo,
+  installation via Apps) ; ouvrir chaque menu, cliquer chaque « Nouveau » et chaque bouton ; parcours complet
+  (création → calcul → validation → comptabilisation → annulation → PDF) ; tester en admin **et** en utilisateur
+  non-admin ; vérifier les montants à la main ; tous les tests verts. Rien n'est livré sans cette recette.
 - Aucun secret (mot de passe, clé, master password) dans le dépôt.
 - Écrire notre propre code. Ne jamais copier du code sous licence OPL (modules payants).
   Code LGPL réutilisable avec mention de l'auteur ; code AGPL = notre module devient AGPL.
