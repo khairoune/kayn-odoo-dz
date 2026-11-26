@@ -15,3 +15,8 @@
 - **Communes non livrées en V1** : les listes disponibles sont à 58 wilayas ; on ne livre pas de données
   fausses (règle qualité des données).
 - Wilaya obligatoire pour une adresse algérienne ; création de wilaya bloquée depuis une fiche contact.
+- **Deux dépôts GitHub** : `kayn-odoo-dz` **public** (modules gratuits, sans clé) et `kayn-odoo-dz-pro`
+  **privé** (Compta DZ, Paie DZ…). Accès client au dépôt pro par **Deploy key en lecture seule, une clé par
+  client** (révocable individuellement) ; le compte GitHub d'Amine n'est jamais connecté chez un client.
+- Installation chez Amine : Git for Windows installé (2.56.1) ; mise à jour = `git pull` + `docker compose restart`
+  + « Mettre à niveau » dans Odoo.
