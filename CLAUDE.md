@@ -13,6 +13,13 @@ Amine n'est pas développeur : Claude écrit, teste et explique ; Amine teste su
 - Base de test : `kayn_dev` (avec données de démo, devise USD bloquée par la démo).
   Une base `kayn_dz` sans démo, en DZD, est prévue pour les tests réels.
 
+## Dépôts
+- `khairoune/kayn-odoo-dz` — **public**, modules gratuits (ce dépôt). Pas de clé pour cloner.
+- `khairoune/kayn-odoo-dz-pro` — **privé**, modules payants (Compta DZ, Paie DZ…).
+  Accès client par **Deploy key en lecture seule, une clé par client** (nom `Client-Ville-AAAA-MM`),
+  révoquée en fin de contrat. Le compte GitHub d'Amine n'est jamais connecté chez un client.
+- Ce dépôt étant public : **jamais** de secret, de donnée client ou d'information sensible.
+
 ## Architecture
 - `kayn_dz_base/` — données de base Algérie (V1, licence LGPL-3, gratuit) :
   - 69 wilayas (`res.country.state`, codes `01`…`69`, nom FR + champ `l10n_dz_name_ar`) ;
