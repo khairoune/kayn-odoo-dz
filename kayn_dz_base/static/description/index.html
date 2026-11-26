@@ -1,0 +1,98 @@
+<section class="container" style="max-width:960px;margin:auto;font-family:Arial,Helvetica,sans-serif;color:#1f2937;">
+
+  <!-- Hero -->
+  <div style="text-align:center;padding:40px 20px;background:linear-gradient(135deg,#006233 0%,#0b8a4a 100%);border-radius:12px;color:#ffffff;">
+    <h1 style="font-size:34px;margin:0 0 10px 0;color:#ffffff;">Algeria Base Data – KAYN DZ Base</h1>
+    <p style="font-size:18px;margin:0;color:#e6f4ec;">
+      The 69 wilayas, NIF, NIS, RC, Tax Article (AI), NIN and legal forms – ready to use in Odoo 20.
+    </p>
+    <p style="margin-top:18px;">
+      <span style="display:inline-block;background:#ffffff;color:#006233;padding:6px 14px;border-radius:20px;font-weight:bold;margin:3px;">Odoo 20 Community</span>
+      <span style="display:inline-block;background:#ffffff;color:#006233;padding:6px 14px;border-radius:20px;font-weight:bold;margin:3px;">Odoo 20 Enterprise</span>
+      <span style="display:inline-block;background:#d21034;color:#ffffff;padding:6px 14px;border-radius:20px;font-weight:bold;margin:3px;">Free – LGPL-3</span>
+    </p>
+  </div>
+
+  <!-- Why -->
+  <div style="padding:30px 10px 10px 10px;">
+    <h2 style="color:#006233;border-bottom:3px solid #006233;padding-bottom:6px;">Why this module?</h2>
+    <p style="font-size:16px;line-height:1.6;">
+      Standard Odoo does not ship the latest list of Algerian wilayas, nor the identifiers every
+      Algerian company must show on its documents. Entering them as free text leads to typos and
+      duplicates. <b>KAYN DZ Base</b> adds clean, controlled Algerian master data to your contacts,
+      so your invoices, reports and future Algerian modules start from reliable data.
+    </p>
+  </div>
+
+  <!-- Features -->
+  <div style="padding:10px;">
+    <h2 style="color:#006233;border-bottom:3px solid #006233;padding-bottom:6px;">Key features</h2>
+    <table style="width:100%;border-collapse:separate;border-spacing:12px;">
+      <tr>
+        <td style="width:50%;vertical-align:top;background:#f3faf6;border-left:5px solid #006233;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#006233;">69 wilayas</h3>
+          <p style="margin:0;line-height:1.5;">All 69 wilayas (Law No. 26-06, Official Journal No. 25 of 2026), with official
+          codes 01 to 69 and names in French and Arabic. Wilaya is mandatory for Algerian addresses,
+          and users cannot create fake wilayas from a contact form.</p>
+        </td>
+        <td style="width:50%;vertical-align:top;background:#f3faf6;border-left:5px solid #006233;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#006233;">NIF instead of "Tax ID"</h3>
+          <p style="margin:0;line-height:1.5;">For Algerian contacts, the standard Tax ID field is labelled
+          <b>NIF</b> (Numéro d'Identification Fiscale) and its format is checked on entry.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align:top;background:#f3faf6;border-left:5px solid #006233;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#006233;">NIS, RC, AI, NIN</h3>
+          <p style="margin:0;line-height:1.5;">Statistical number (NIS), Trade Register (RC), Tax Article (AI)
+          and National ID (NIN), built on the <b>native additional identifiers system of Odoo 20</b> –
+          no custom hacks, upgrade-friendly. Basic format checks included.</p>
+        </td>
+        <td style="vertical-align:top;background:#f3faf6;border-left:5px solid #006233;border-radius:8px;padding:16px;">
+          <h3 style="margin-top:0;color:#006233;">Legal form</h3>
+          <p style="margin:0;line-height:1.5;">Closed list of Algerian legal forms on companies
+          (EURL, SARL, SPA, SNC…) instead of free text, for clean reporting and filters.</p>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Screenshots (add PNG files in this folder, then uncomment)
+  <div style="padding:10px;text-align:center;">
+    <h2 style="color:#006233;border-bottom:3px solid #006233;padding-bottom:6px;text-align:left;">Screenshots</h2>
+    <img src="screenshot_contact.png" style="max-width:100%;border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;"/>
+    <img src="screenshot_wilayas.png" style="max-width:100%;border:1px solid #e5e7eb;border-radius:8px;margin:10px 0;"/>
+  </div>
+  -->
+
+  <!-- Install -->
+  <div style="padding:10px;">
+    <h2 style="color:#006233;border-bottom:3px solid #006233;padding-bottom:6px;">Installation</h2>
+    <ol style="font-size:16px;line-height:1.8;">
+      <li>Copy <code>kayn_dz_base</code> and <code>kayn_support</code> into your addons folder.</li>
+      <li>Restart Odoo, activate developer mode, then <b>Apps → Update Apps List</b>.</li>
+      <li>Search for <b>KAYN DZ Base</b> and click <b>Activate</b>.</li>
+    </ol>
+    <p style="line-height:1.6;">Works on a fresh database or an existing one. It complements the official
+    Algerian accounting localization (<code>l10n_dz</code>) and does not replace it.</p>
+  </div>
+
+  <!-- Roadmap -->
+  <div style="padding:10px;">
+    <h2 style="color:#006233;border-bottom:3px solid #006233;padding-bottom:6px;">Coming next</h2>
+    <ul style="font-size:16px;line-height:1.8;">
+      <li>Arabic translation of the interface.</li>
+      <li>Municipalities (communes) linked to each wilaya.</li>
+      <li>NIF / NIS / RC / AI printed on invoices (Algerian accounting module).</li>
+    </ul>
+  </div>
+
+  <!-- Support -->
+  <div style="margin:20px 10px 30px 10px;padding:20px;background:#fff7ed;border:1px solid #fdba74;border-radius:10px;">
+    <h3 style="margin-top:0;color:#9a3412;">Support</h3>
+    <p style="margin:0;line-height:1.6;">Found a bug? Use the <b>Support KAYN</b> menu
+    (installed with this module): it builds a complete technical report (.zip) you can send to us,
+    with passwords and keys automatically hidden. Developed in Oran, Algeria, by KAYN Services.</p>
+  </div>
+
+</section>

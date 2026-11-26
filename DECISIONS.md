@@ -30,3 +30,7 @@
 - Le rapport n'est **pas** envoyé automatiquement sur Internet : l'utilisateur télécharge le .zip et l'envoie
   (confidentialité des données du client, pas de dépendance réseau).
 - Mots de passe, jetons et clés masqués dans le rapport.
+
+## 2026-11-26 (Vitrine Odoo Apps)
+- Page vitrine `kayn_dz_base/static/description/index.html` rédigée **en anglais** (règle Odoo Apps), HTML statique sans JS.
+- Avant publication : icône KAYN (`static/description/icon.png`), captures d'écran, et publier aussi `kayn_support` (dépendance).
