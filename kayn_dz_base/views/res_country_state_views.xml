@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_country_state_tree_dz" model="ir.ui.view">
+        <field name="name">res.country.state.list.dz</field>
+        <field name="model">res.country.state</field>
+        <field name="inherit_id" ref="base.view_country_state_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="l10n_dz_name_ar" optional="show"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_country_state_form_dz" model="ir.ui.view">
+        <field name="name">res.country.state.form.dz</field>
+        <field name="model">res.country.state</field>
+        <field name="inherit_id" ref="base.view_country_state_form"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="l10n_dz_name_ar"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_country_state_search_dz" model="ir.ui.view">
+        <field name="name">res.country.state.search.dz</field>
+        <field name="model">res.country.state</field>
+        <field name="inherit_id" ref="base.view_country_state_search"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="code"/>
+                <field name="l10n_dz_name_ar"/>
+            </field>
+        </field>
+    </record>
+</odoo>

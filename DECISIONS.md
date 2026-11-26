@@ -1,0 +1,17 @@
+# Journal des décisions — kayn-odoo-dz
+
+## 2026-11-26
+- **Odoo 20 uniquement** pour le développement (Docker), au lieu de 19 : premier sur le créneau
+  « modules algériens Odoo 20 », support plus long. Une copie 19 pourra être faite à la demande.
+- **Écrire nos propres modules**, s'inspirer seulement des idées des anciens modules DZ.
+- **DZ Base gratuit (LGPL-3)** pour la visibilité ; Compta DZ et Paie DZ payants (licence à définir).
+- **69 wilayas** (loi n° 26-06, JO n° 25 de 2026) : 59 Aflou, 60 Barika, 61 El Kantara, 62 Bir El Ater,
+  63 El Aricha, 64 Ksar Chellala, 65 Aïn Oussera, 66 Messaad, 67 Ksar El Boukhari, 68 Bou Saâda,
+  69 El Abiodh Sidi Cheikh (numérotation selon algerie-eco.com, juin 2026 — à recouper avec le JO).
+- Le **NIF** utilise le champ standard « N° TVA » renommé « NIF » pour l'Algérie (comme les autres
+  localisations Odoo) ; NIS, RC, AI, NIN passent par le système natif `additional_identifiers` d'Odoo 20.
+- Formats V1 (à valider par un comptable) : NIF 15 ou 20 chiffres ; NIS 15 ; AI 11 ; NIN 18 ;
+  RC = chiffres, majuscules, « / » et « - », 6 à 25 caractères, mis en majuscules automatiquement.
+- **Communes non livrées en V1** : les listes disponibles sont à 58 wilayas ; on ne livre pas de données
+  fausses (règle qualité des données).
+- Wilaya obligatoire pour une adresse algérienne ; création de wilaya bloquée depuis une fiche contact.

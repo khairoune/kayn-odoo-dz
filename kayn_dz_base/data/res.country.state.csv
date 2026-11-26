@@ -1,0 +1,70 @@
+id,country_id:id,code,name,l10n_dz_name_ar
+state_dz_01,base.dz,01,Adrar,أدرار
+state_dz_02,base.dz,02,Chlef,الشلف
+state_dz_03,base.dz,03,Laghouat,الأغواط
+state_dz_04,base.dz,04,Oum El Bouaghi,أم البواقي
+state_dz_05,base.dz,05,Batna,باتنة
+state_dz_06,base.dz,06,Béjaïa,بجاية
+state_dz_07,base.dz,07,Biskra,بسكرة
+state_dz_08,base.dz,08,Béchar,بشار
+state_dz_09,base.dz,09,Blida,البليدة
+state_dz_10,base.dz,10,Bouira,البويرة
+state_dz_11,base.dz,11,Tamanrasset,تمنراست
+state_dz_12,base.dz,12,Tébessa,تبسة
+state_dz_13,base.dz,13,Tlemcen,تلمسان
+state_dz_14,base.dz,14,Tiaret,تيارت
+state_dz_15,base.dz,15,Tizi Ouzou,تيزي وزو
+state_dz_16,base.dz,16,Alger,الجزائر
+state_dz_17,base.dz,17,Djelfa,الجلفة
+state_dz_18,base.dz,18,Jijel,جيجل
+state_dz_19,base.dz,19,Sétif,سطيف
+state_dz_20,base.dz,20,Saïda,سعيدة
+state_dz_21,base.dz,21,Skikda,سكيكدة
+state_dz_22,base.dz,22,Sidi Bel Abbès,سيدي بلعباس
+state_dz_23,base.dz,23,Annaba,عنابة
+state_dz_24,base.dz,24,Guelma,قالمة
+state_dz_25,base.dz,25,Constantine,قسنطينة
+state_dz_26,base.dz,26,Médéa,المدية
+state_dz_27,base.dz,27,Mostaganem,مستغانم
+state_dz_28,base.dz,28,M'Sila,المسيلة
+state_dz_29,base.dz,29,Mascara,معسكر
+state_dz_30,base.dz,30,Ouargla,ورقلة
+state_dz_31,base.dz,31,Oran,وهران
+state_dz_32,base.dz,32,El Bayadh,البيض
+state_dz_33,base.dz,33,Illizi,إليزي
+state_dz_34,base.dz,34,Bordj Bou Arréridj,برج بوعريريج
+state_dz_35,base.dz,35,Boumerdès,بومرداس
+state_dz_36,base.dz,36,El Tarf,الطارف
+state_dz_37,base.dz,37,Tindouf,تندوف
+state_dz_38,base.dz,38,Tissemsilt,تيسمسيلت
+state_dz_39,base.dz,39,El Oued,الوادي
+state_dz_40,base.dz,40,Khenchela,خنشلة
+state_dz_41,base.dz,41,Souk Ahras,سوق أهراس
+state_dz_42,base.dz,42,Tipaza,تيبازة
+state_dz_43,base.dz,43,Mila,ميلة
+state_dz_44,base.dz,44,Aïn Defla,عين الدفلى
+state_dz_45,base.dz,45,Naâma,النعامة
+state_dz_46,base.dz,46,Aïn Témouchent,عين تموشنت
+state_dz_47,base.dz,47,Ghardaïa,غرداية
+state_dz_48,base.dz,48,Relizane,غليزان
+state_dz_49,base.dz,49,Timimoun,تيميمون
+state_dz_50,base.dz,50,Bordj Badji Mokhtar,برج باجي مختار
+state_dz_51,base.dz,51,Ouled Djellal,أولاد جلال
+state_dz_52,base.dz,52,Béni Abbès,بني عباس
+state_dz_53,base.dz,53,In Salah,عين صالح
+state_dz_54,base.dz,54,In Guezzam,عين قزام
+state_dz_55,base.dz,55,Touggourt,تقرت
+state_dz_56,base.dz,56,Djanet,جانت
+state_dz_57,base.dz,57,El M'Ghair,المغير
+state_dz_58,base.dz,58,El Meniaa,المنيعة
+state_dz_59,base.dz,59,Aflou,أفلو
+state_dz_60,base.dz,60,Barika,بريكة
+state_dz_61,base.dz,61,El Kantara,القنطرة
+state_dz_62,base.dz,62,Bir El Ater,بئر العاتر
+state_dz_63,base.dz,63,El Aricha,العريشة
+state_dz_64,base.dz,64,Ksar Chellala,قصر الشلالة
+state_dz_65,base.dz,65,Aïn Oussera,عين وسارة
+state_dz_66,base.dz,66,Messaad,مسعد
+state_dz_67,base.dz,67,Ksar El Boukhari,قصر البخاري
+state_dz_68,base.dz,68,Bou Saâda,بوسعادة
+state_dz_69,base.dz,69,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ

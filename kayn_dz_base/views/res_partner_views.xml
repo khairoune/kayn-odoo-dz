@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_dz" model="ir.ui.view">
+        <field name="name">res.partner.form.dz</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <!-- Liste fermée : on ne crée jamais une wilaya depuis une fiche contact -->
+            <xpath expr="//field[@name='state_id']" position="attributes">
+                <attribute name="options">{'no_open': True, 'no_create': True}</attribute>
+            </xpath>
+            <xpath expr="//div[@name='identifiers']" position="after">
+                <field name="l10n_dz_legal_form"
+                       invisible="country_code != 'DZ' or not is_company"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_tree_dz" model="ir.ui.view">
+        <field name="name">res.partner.list.dz</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <field name="vat" position="after">
+                <field name="l10n_dz_legal_form" optional="hide"/>
+            </field>
+        </field>
+    </record>
+</odoo>
